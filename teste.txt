@@ -1,1 +1,2 @@
 meu primeiro versionamento com Git.
+Linha nova adcionada ao arquivo principal no PC.
